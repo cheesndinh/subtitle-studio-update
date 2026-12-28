@@ -14,6 +14,10 @@ Không. GitHub tự thêm mục đó và nút **Code** màu xanh, chúng chỉ c
 
 Bình thường thì không, bộ cài tự tải. Chỉ tải bằng tay khi cài cho máy không có mạng.
 
+## YouTube hoặc TikTok không chạy
+
+Mở `chrome://extensions` xem tiện ích **Subtitle Studio** còn bật không, rồi bấm nút ⟳ của nó. Vẫn chưa được thì làm lại các bước [cài tiện ích](4-dang-bai.md#youtube-shorts-và-tiktok).
+
 ## Bộ cài báo không ghi được file
 
 Subtitle Studio đang mở. Đóng phần mềm rồi bấm thử lại.

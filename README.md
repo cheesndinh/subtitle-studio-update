@@ -13,12 +13,13 @@
 </p>
 
 <p align="center">
-  <b>Bản 3.1.0</b> · Bộ cài chỉ 2,3 MB · Windows 10/11 64-bit · Cần key bản quyền
+  <b>Bản 3.2.0</b> · Bộ cài chỉ 2,3 MB · Windows 10/11 64-bit · Cần key bản quyền
 </p>
 
 <p align="center">
   <a href="huong-dan/1-cai-dat.md">Cài đặt</a> ·
   <a href="huong-dan/2-su-dung.md">Cách dùng</a> ·
+  <a href="huong-dan/4-dang-bai.md">Đăng bài</a> ·
   <a href="huong-dan/3-loi-thuong-gap.md">Lỗi thường gặp</a> ·
   <a href="https://github.com/cheesndinh/subtitle-studio-update/releases">Tất cả phiên bản</a>
 </p>
@@ -45,13 +46,16 @@ Cần cài cho máy không có mạng? Xem [cách cài bằng các gói tải s�
 | **Che phụ đề gốc** | Làm mờ hoặc phủ hộp màu, kéo khung ngay trên video |
 | **Trang trí** | Chỉnh kiểu chữ, thêm logo và chữ |
 | **Xử lý cả thư mục** | Nhiều video trong một lần chạy, bỏ qua file đã xuất |
+| **Đăng bài** | Facebook, YouTube Shorts, TikTok: đăng hàng loạt hoặc hẹn giờ ([hướng dẫn](huong-dan/4-dang-bai.md)) |
 | **Tải video** | Lấy video về để đưa vào xử lý |
 
 ![Màn hình chỉnh sửa phụ đề và lồng tiếng](images/chinh-sua-phu-de.png)
 
+![Tab đăng bài lên Facebook, YouTube Shorts và TikTok](images/dang-bai.png)
+
 ## Trong bộ cài có gì
 
-Phần mềm được chia thành các gói nhỏ. Từ bản này trở đi, khi cập nhật trong app, bộ cài chỉ tải lại gói nào có thay đổi.
+Phần mềm được chia thành các gói nhỏ. Khi cập nhật, bộ cài chỉ tải lại gói nào có thay đổi. Từ bản 3.1.0 lên bản này chỉ cần tải gói 1, khoảng 41 MB.
 
 | Gói | Nội dung | Tải về | Sau khi cài |
 |---|---|---:|---:|
@@ -66,12 +70,13 @@ Phần mềm được chia thành các gói nhỏ. Từ bản này trở đi, kh
 
 Mã SHA-256 của từng gói nằm trong [SHA256SUMS.txt](kiem-tra-file/SHA256SUMS.txt). Bộ cài tự đối chiếu mã này và từ chối gói bị sai.
 
-## Mới trong bản 3.1.0
+## Mới trong bản 3.2.0
 
-- Chọn lồng tiếng Nam, Nữ hoặc Cặp Nam – Nữ, thêm giọng nam trẻ.
-- Dịch cả thư mục và tải video ổn định hơn.
-- Màn hình chính gọn hơn, hình xem trước nét hơn.
-- Bộ cài từ 1,1 GB còn 2,3 MB, tổng dung lượng phải tải còn 927 MB.
+- Đăng YouTube Shorts và TikTok bằng Chrome của bạn, có thể chạy nền không hiện cửa sổ.
+- Facebook: đẩy sẵn lịch lên hàng chờ, tự chuyển đúng Fanpage, chặn đăng trùng bài.
+- Quét thư mục nhiều video nhanh hơn và không làm đứng phần mềm.
+- Hỏi lại trước khi đóng nếu vẫn còn lịch đăng sắp đến giờ.
+- Phần mềm không còn lưu mật khẩu Facebook. Bạn đăng nhập một lần trong Studio Web.
 
 ## Đang dùng bản cũ
 
